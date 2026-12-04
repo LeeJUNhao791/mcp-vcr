@@ -1,0 +1,17 @@
+{
+  "calls": [
+    {
+      "name": "read_note",
+      "arguments": {
+        "note_name": "release-checklist.md"
+      }
+    },
+    {
+      "name": "sum_numbers",
+      "arguments": {
+        "a": 40,
+        "b": 2
+      }
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-vcr"
+version = "0.1.0-preview.1"
+description = "The vcrpy + security fuzzer for MCP servers: record live tool calls once, replay deterministically in CI with zero LLM tokens, and catch schema drift & path-leak bugs before shipping."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.11"
+authors = [
+  {name = "LeeJUNhao791"}
+]
+keywords = ["mcp", "model-context-protocol", "testing", "fuzzing", "vcr", "security", "ci"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Software Development :: Testing",
+  "Topic :: Security",
+]
+dependencies = []
+
+[project.scripts]
+mcp-vcr = "mcp_vcr.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/LeeJUNhao791/mcp-vcr"
+Repository = "https://github.com/LeeJUNhao791/mcp-vcr"
+Issues = "https://github.com/LeeJUNhao791/mcp-vcr/issues"
+
+[tool.setuptools.packages.find]
+include = ["mcp_vcr*"]

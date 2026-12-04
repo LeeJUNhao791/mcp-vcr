@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="300" viewBox="0 0 840 300" role="img" aria-label="MCP-VCR: buggy_mcp.py FAIL vs hardened_mcp.py PASS">
+  <rect width="840" height="300" rx="14" fill="#0b0f17"/>
+  <text x="28" y="38" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="700">MCP-VCR &middot; 15-Second Time-to-WOW</text>
+  <text x="28" y="60" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">Zero-dependency stdio record/replay + adversarial schema fuzzer (0 LLM tokens in CI)</text>
+
+  <!-- Left card: buggy_mcp.py FAIL -->
+  <rect x="28" y="80" width="380" height="194" rx="10" fill="#111827" stroke="#ef4444" stroke-width="2"/>
+  <text x="46" y="108" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="700">examples/buggy_mcp.py</text>
+  <rect x="322" y="90" width="70" height="26" rx="13" fill="#dc2626"/>
+  <text x="357" y="108" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">FAIL</text>
+  <line x1="46" y1="124" x2="390" y2="124" stroke="#1f2937" stroke-width="1"/>
+  <text x="46" y="148" fill="#fca5a5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">[E_TOOL_REMOVED] sum_numbers missing</text>
+  <text x="46" y="172" fill="#fca5a5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">[E_NEW_REQUIRED_PARAM] workspace required</text>
+  <text x="46" y="196" fill="#fca5a5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">[E_PATH_LEAK] /home/ci-runner/secrets/..</text>
+  <text x="46" y="220" fill="#fca5a5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">[E_SERVER_CRASH] unhandled NUL byte</text>
+  <text x="46" y="256" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">exit code: 1 &middot; LLM tokens: 0</text>
+
+  <!-- Right card: hardened_mcp.py PASS -->
+  <rect x="432" y="80" width="380" height="194" rx="10" fill="#111827" stroke="#22c55e" stroke-width="2"/>
+  <text x="450" y="108" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="700">examples/hardened_mcp.py</text>
+  <rect x="726" y="90" width="70" height="26" rx="13" fill="#16a34a"/>
+  <text x="761" y="108" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">PASS</text>
+  <line x1="450" y1="124" x2="794" y2="124" stroke="#1f2937" stroke-width="1"/>
+  <text x="450" y="148" fill="#86efac" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">[OK] tools/list schema contract intact</text>
+  <text x="450" y="172" fill="#86efac" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">[OK] tools/call responses match cassette</text>
+  <text x="450" y="196" fill="#86efac" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">[OK] 33 adversarial fuzz cases survived</text>
+  <text x="450" y="220" fill="#86efac" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">[OK] 0 host path leaks &middot; 0 crashes</text>
+  <text x="450" y="256" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">exit code: 0 &middot; LLM tokens: 0</text>
+</svg>
