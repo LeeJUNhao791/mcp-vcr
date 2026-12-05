@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "asset": "mcp-vcr-terminal-demo.gif",
+  "capture_kind": "terminal transcript rendering",
+  "screen_recording": false,
+  "captured_utc": "2026-12-05T14:05:14.443044+00:00",
+  "scope": "Actual local CLI executions against included deterministic offline example servers. No live agent, LLM/API call, or real business session.",
+  "source_repository": "https://github.com/LeeJUNhao791/mcp-vcr",
+  "source_commit": "9edd165b572ff28afa0af969702b119f18bd7a10",
+  "sources": [
+    {
+      "path": "examples/sample-calls.json",
+      "sha256": "935ec4311ebaac9c75760705da087472b29b3a6789fc7a780329cf640de2f1e8",
+      "url": "https://github.com/LeeJUNhao791/mcp-vcr/blob/9edd165b572ff28afa0af969702b119f18bd7a10/examples/sample-calls.json"
+    },
+    {
+      "path": "examples/hardened_mcp.py",
+      "sha256": "e39eafdeb11bae67ccd999f3af0fc67408f2520fefb0eee8ed358e5c0799e189",
+      "url": "https://github.com/LeeJUNhao791/mcp-vcr/blob/9edd165b572ff28afa0af969702b119f18bd7a10/examples/hardened_mcp.py"
+    },
+    {
+      "path": "examples/buggy_mcp.py",
+      "sha256": "e4bde3b0df671c16a3804eb939f676990f27ea775b8a595b898b7b904a7d3153",
+      "url": "https://github.com/LeeJUNhao791/mcp-vcr/blob/9edd165b572ff28afa0af969702b119f18bd7a10/examples/buggy_mcp.py"
+    },
+    {
+      "path": "mcp_vcr/__init__.py",
+      "sha256": "6e2811e91522bc8c4fe3ff0e58da209b5694f4a1d5f92f2686aa5811ce11369e",
+      "url": "https://github.com/LeeJUNhao791/mcp-vcr/blob/9edd165b572ff28afa0af969702b119f18bd7a10/mcp_vcr/__init__.py"
+    },
+    {
+      "path": "mcp_vcr/__main__.py",
+      "sha256": "85a3991e53df5420184c2ff6db11b61c43dee28aced9de1ec7e1e21ce87a8f5d",
+      "url": "https://github.com/LeeJUNhao791/mcp-vcr/blob/9edd165b572ff28afa0af969702b119f18bd7a10/mcp_vcr/__main__.py"
+    },
+    {
+      "path": "mcp_vcr/cli.py",
+      "sha256": "a29aeb60d566269b816a3ff69fa41ba62e03c5b8cb8e795c59aa6c8e565282a7",
+      "url": "https://github.com/LeeJUNhao791/mcp-vcr/blob/9edd165b572ff28afa0af969702b119f18bd7a10/mcp_vcr/cli.py"
+    },
+    {
+      "path": "mcp_vcr/fuzzer.py",
+      "sha256": "ba737c74a79716104630d55eb120cfc5b80410fb3df2e84fdce51cdf87b71d9b",
+      "url": "https://github.com/LeeJUNhao791/mcp-vcr/blob/9edd165b572ff28afa0af969702b119f18bd7a10/mcp_vcr/fuzzer.py"
+    },
+    {
+      "path": "mcp_vcr/redact.py",
+      "sha256": "467fb9f98c39da7cab837be2ee3dc102cdff4bcdb261a692cb8e32671305db7a",
+      "url": "https://github.com/LeeJUNhao791/mcp-vcr/blob/9edd165b572ff28afa0af969702b119f18bd7a10/mcp_vcr/redact.py"
+    },
+    {
+      "path": "mcp_vcr/report.py",
+      "sha256": "74c021eb89868c3d7c9824a982394b765b6951a48b8fcce141d7a15aad0a0b5c",
+      "url": "https://github.com/LeeJUNhao791/mcp-vcr/blob/9edd165b572ff28afa0af969702b119f18bd7a10/mcp_vcr/report.py"
+    },
+    {
+      "path": "mcp_vcr/schema.py",
+      "sha256": "3f20749f977e701859151363c5e92e0425849e9ee63870a291b16a13de5b62e9",
+      "url": "https://github.com/LeeJUNhao791/mcp-vcr/blob/9edd165b572ff28afa0af969702b119f18bd7a10/mcp_vcr/schema.py"
+    },
+    {
+      "path": "mcp_vcr/transport.py",
+      "sha256": "98becc1ed3b23c49b2ef4f74bdf58c1ee2ff2ff1e32dc0955dfb770227e5d793",
+      "url": "https://github.com/LeeJUNhao791/mcp-vcr/blob/9edd165b572ff28afa0af969702b119f18bd7a10/mcp_vcr/transport.py"
+    }
+  ],
+  "runtime": {
+    "python": "3.11.4",
+    "operating_system": "Windows",
+    "renderer": "Pillow 12.3.0"
+  },
+  "presentation": {
+    "width": 1200,
+    "height": 620,
+    "frame_durations_ms": [
+      5000,
+      5000,
+      5000
+    ],
+    "total_duration_ms": 15000,
+    "text_edits": "Command and output text are unchanged; terminal line endings are normalized and long lines wrap visually. Phase titles, scope labels and observed exit-code annotations are added. Timing is a fixed presentation duration, not execution speed."
+  },
+  "commands": [
+    {
+      "command": "python -B -m mcp_vcr record --out cassette.json --script examples/sample-calls.json -- python -B examples/hardened_mcp.py",
+      "argv": [
+        "python",
+        "-B",
+        "-m",
+        "mcp_vcr",
+        "record",
+        "--out",
+        "cassette.json",
+        "--script",
+        "examples/sample-calls.json",
+        "--",
+        "python",
+        "-B",
+        "examples/hardened_mcp.py"
+      ],
+      "exit_code": 0,
+      "started_utc": "2026-12-05T14:05:13.585855+00:00"
+    },
+    {
+      "command": "python -B -m mcp_vcr replay cassette.json --out rep-pass -- python -B examples/hardened_mcp.py",
+      "argv": [
+        "python",
+        "-B",
+        "-m",
+        "mcp_vcr",
+        "replay",
+        "cassette.json",
+        "--out",
+        "rep-pass",
+        "--",
+        "python",
+        "-B",
+        "examples/hardened_mcp.py"
+      ],
+      "exit_code": 0,
+      "started_utc": "2026-12-05T14:05:13.908432+00:00"
+    },
+    {
+      "command": "python -B -m mcp_vcr replay cassette.json --out rep-fail -- python -B examples/buggy_mcp.py",
+      "argv": [
+        "python",
+        "-B",
+        "-m",
+        "mcp_vcr",
+        "replay",
+        "cassette.json",
+        "--out",
+        "rep-fail",
+        "--",
+        "python",
+        "-B",
+        "examples/buggy_mcp.py"
+      ],
+      "exit_code": 1,
+      "started_utc": "2026-12-05T14:05:14.206200+00:00"
+    }
+  ],
+  "transcript": {
+    "path": "mcp-vcr-terminal-transcript.txt",
+    "sha256": "90d71d6eadc08c8e05836d9fecbd46c94d91c756843d6a038278a428edce498c"
+  },
+  "gif_sha256": "3c96d2f0b3a8ef84dc2328e78208795568ff40c62db0dbc39880ddc97a12d01e",
+  "sha256_basis": "Raw source-archive bytes and committed media bytes (LF text). Git checkouts that convert text line endings may differ.",
+  "retained_execution_artifacts": {
+    "cassette.json": "50fe7d288ced64ac97ac3514ba1d78911cf26d073aa9f86cdf034fb9b5b15ad4",
+    "rep-pass/report.json": "cb223e03764eaad10b05c915b78a02ff3e21a3e2241914d480b4d309f198aff1",
+    "rep-fail/report.json": "3a8ab96c5bc9e27571dc8b38e371073bd3278bb47d861899c1972989baa4fd86"
+  },
+  "capture_script_sha256": "501fbd1f9a48bf183ddf76c15f49197da0cd7648cd4390073e1f010377cd155b",
+  "render_script_sha256": "dabef0aac53e88b10a80e7d4fb7f51f13fcb9808c66f1156bf90a5c202e01ec9",
+  "retention": "The full source archive, cassette, raw stdout/stderr and replay bundles are retained in maintenance validation evidence; the public transcript and pinned source links accompany this GIF."
+}

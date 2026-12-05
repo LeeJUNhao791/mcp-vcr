@@ -1,0 +1,18 @@
+MCP-VCR: actual offline example commands
+Presentation: terminal transcript rendering, not a screen recording.
+Source commit: 9edd165b572ff28afa0af969702b119f18bd7a10
+
+$ python -B -m mcp_vcr record --out cassette.json --script examples/sample-calls.json -- python -B examples/hardened_mcp.py
+[mcp-vcr record] Wrote cassette.json (frames=4, tools=2, schema_tokens=84, redactions=0)
+[observed exit code: 0]
+
+$ python -B -m mcp_vcr replay cassette.json --out rep-pass -- python -B examples/hardened_mcp.py
+[mcp-vcr replay] PASS (calls=2, findings=0, schema_tokens=84, llm_tokens=0)
+[observed exit code: 0]
+
+$ python -B -m mcp_vcr replay cassette.json --out rep-fail -- python -B examples/buggy_mcp.py
+[mcp-vcr replay] FAIL (calls=2, findings=3, schema_tokens=52, llm_tokens=0)
+  - [E_NEW_REQUIRED_PARAM] Parameter 'workspace' on tool 'read_note' became newly required.
+  - [E_TOOL_REMOVED] Tool 'sum_numbers' present in cassette was removed from tools/list.
+  - [E_CALL_KEY_REMOVED] Tool 'sum_numbers' response JSON dropped keys: sum.
+[observed exit code: 1]
