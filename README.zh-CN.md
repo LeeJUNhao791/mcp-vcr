@@ -12,7 +12,9 @@
 
 *纯 Python 3.11+ 标准库 &middot; 零第三方 `pip` 依赖 &middot; 跨平台（Linux / macOS / Windows）*
 
-![MCP-VCR 演示：buggy_mcp.py FAIL 对比 hardened_mcp.py PASS](docs/assets/mcp-vcr-demo.svg)
+![MCP-VCR：实际离线录制、加固示例回放 PASS、缺陷示例回放 FAIL](docs/assets/mcp-vcr-terminal-demo.gif)
+
+15 秒**终端日志渲染动画（terminal transcript rendering）**：来自仓库内离线示例的实际 CLI 执行，不是屏幕录制，也不代表真实 Agent 或业务会话。[命令日志](docs/assets/mcp-vcr-terminal-transcript.txt) · [媒体清单与固定源码](docs/assets/mcp-vcr-terminal-demo.manifest.json)
 
 </div>
 

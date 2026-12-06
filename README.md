@@ -12,7 +12,9 @@
 
 *Pure Python 3.11+ standard library &middot; Zero `pip` dependencies &middot; Cross-platform (Linux, macOS, Windows)*
 
-![MCP-VCR Demo: buggy_mcp.py FAIL vs hardened_mcp.py PASS](docs/assets/mcp-vcr-demo.svg)
+![MCP-VCR: actual offline record, hardened replay PASS, and buggy replay FAIL](docs/assets/mcp-vcr-terminal-demo.gif)
+
+15-second **terminal transcript rendering** of actual CLI executions against the included offline examples, not a screen recording or a live agent/business session. [Command log](docs/assets/mcp-vcr-terminal-transcript.txt) · [Media manifest and pinned source](docs/assets/mcp-vcr-terminal-demo.manifest.json)
 
 </div>
 
