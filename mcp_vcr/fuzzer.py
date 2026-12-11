@@ -181,7 +181,7 @@ def fuzz_server(
                     resp_str = _response_text(resp)
                     # Note: ignore the exact injected host path if the server merely echoed the input string
                     # in a validation error? Wait: echoing raw user input with host paths is still risky,
-                    # AND leaking an actual server host path (like C:\Users\Cadabra\... or /home/runner/...)
+                    # AND leaking an actual server host path (like C:\Users\alice\... or /home/runner/...)
                     # is definitely a leak! To avoid false positives when a hardened server says
                     # "Invalid path: /Users/victim/.ssh/id_rsa", we exclude the injected payload literal
                     # itself if it matches, while catching ANY other host path (such as the real host path).
