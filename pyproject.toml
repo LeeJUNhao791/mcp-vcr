@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "mcp-vcr"
-version = "0.1.0-preview.1"
+version = "0.1.0-preview.2"
 description = "The vcrpy + security fuzzer for MCP servers: record live tool calls once, replay deterministically in CI with zero LLM tokens, and catch schema drift & path-leak bugs before shipping."
 readme = "README.md"
 license = {text = "MIT"}
