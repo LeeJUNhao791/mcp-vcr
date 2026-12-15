@@ -2,6 +2,11 @@
 
 All notable changes to **MCP-VCR** will be documented in this file.
 
+## [v0.1.0-preview.2] - 2026-12-15
+
+- Replace a local username in a source comment with a generic placeholder. Earlier archives and Git history remain unchanged.
+- Include the offline terminal demo, its transcript and the media manifest.
+
 ## [v0.1.0-preview.1] - 2026-12-04
 
 ### Added
