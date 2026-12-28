@@ -5,10 +5,12 @@
 **English** | [简体中文](README.zh-CN.md)
 
 [![CI](https://img.shields.io/github/actions/workflow/status/LeeJUNhao791/mcp-vcr/ci.yml?branch=main&label=CI)](https://github.com/LeeJUNhao791/mcp-vcr/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/LeeJUNhao791/mcp-vcr?include_prereleases&label=Release)](https://github.com/LeeJUNhao791/mcp-vcr/releases)
+[![Release](https://img.shields.io/github/v/release/LeeJUNhao791/mcp-vcr)](https://github.com/LeeJUNhao791/mcp-vcr/releases/latest)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 **The `vcrpy` + security fuzzer for MCP servers: record live agent tool calls once, replay deterministically in CI with zero LLM tokens, and catch schema drift & path-leak bugs before shipping.**
+
+> Stable release [**v0.1.0**](https://github.com/LeeJUNhao791/mcp-vcr/releases/tag/v0.1.0): GitHub tag `v0.1.0` matches `pyproject.toml` `0.1.0`; `mcp-vcr --version` prints `mcp-vcr 0.1.0`. Verified offline against the bundled examples and unittest suite (no live LLM calls). See [CHANGELOG.md](CHANGELOG.md).
 
 *Pure Python 3.11+ standard library &middot; Zero `pip` dependencies &middot; Cross-platform (Linux, macOS, Windows)*
 

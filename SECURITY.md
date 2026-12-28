@@ -8,4 +8,4 @@ If you discover a security vulnerability in **MCP-VCR** (for example, a redactio
 
 | Version | Supported |
 | --- | --- |
-| `0.1.x-preview` | Yes |
+| `0.1.x` | Yes |

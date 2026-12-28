@@ -2,6 +2,19 @@
 
 All notable changes to **MCP-VCR** will be documented in this file.
 
+## [0.1.0] - 2026-12-28
+
+First stable SemVer release promoted from `v0.1.0-preview.2` (incorporating the PEP 440 packaging fix from commit `283ba77`).
+
+### Changed
+- Promoted package and runtime version to stable `0.1.0` across `pyproject.toml` (updating `0.1.0rc2` -> `0.1.0` and Trove classifier to `Development Status :: 4 - Beta`), `mcp_vcr/__init__.py`, and CLI `--version` (`mcp-vcr 0.1.0`).
+- Updated `SECURITY.md` supported version line to `0.1.x`.
+- Updated `README.md` and `README.zh-CN.md` release badges to target `/releases/latest`, added a stable `v0.1.0` release note, and expanded `README.zh-CN.md` (including the full CLI reference table and installation/testing instructions) to exact line-for-line parity with `README.md`.
+- Added an end-to-end CLI `--version` test in `tests/test_cli_e2e.py`.
+
+### Verification
+- Verified offline via `python -B -m unittest discover -s tests -v` and offline `record`/`replay`/`fuzz` checks against `examples/hardened_mcp.py` and `examples/buggy_mcp.py`; no live external LLM APIs or third-party production MCP servers were invoked during release verification.
+
 ## [v0.1.0-preview.2] - 2026-12-15
 
 - Replace a local username in a source comment with a generic placeholder. Earlier archives and Git history remain unchanged.

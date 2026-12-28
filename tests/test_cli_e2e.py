@@ -18,6 +18,17 @@ CALLS = str(REPO_ROOT / "examples" / "sample-calls.json")
 
 
 class CliE2ETests(unittest.TestCase):
+    def test_version_output(self) -> None:
+        proc = subprocess.run(
+            [sys.executable, "-B", "-m", "mcp_vcr", "--version"],
+            cwd=str(REPO_ROOT),
+            text=True,
+            capture_output=True,
+            timeout=10,
+        )
+        self.assertEqual(proc.returncode, 0, msg=proc.stderr)
+        self.assertEqual(proc.stdout.strip(), "mcp-vcr 0.1.0")
+
     def test_record_replay_and_fuzz_pass_on_hardened(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             tmp_path = Path(tmp)
